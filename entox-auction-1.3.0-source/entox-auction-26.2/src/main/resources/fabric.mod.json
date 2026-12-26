@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "entoxauction",
+  "version": "1.3.0",
+  "name": "Entox Auction",
+  "description": "Auktionen mit Leaderboard. Taste K.",
+  "authors": ["Entox_"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["entox.auction.AuctionMod"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
